@@ -40,3 +40,14 @@ Excel | PostgreSQL | SQL | Power BI | DAX | Data Cleaning | Data Analysis | Dash
 **Pratik Pise**
 
 Data Analytics Project
+
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](PowerBI/Executive_Overview.png)
+
+### Customer Analysis
+![Customer Analysis](PowerBI/Customer_Analysis.png)
+
+### Risk & Dispute Analysis
+![Risk and Dispute Analysis](PowerBI/Risk_Dispute_Analysis.png)
